@@ -8,6 +8,10 @@ Raul's houseboat isn't there once the story is done with it. This mod restores i
 
 </div>
 
+<!-- photos -->
+![Raul's houseboat at its dock at sunset](images/cover.jpg)
+<!-- /photos -->
+
 ## What this mod does
 - **Brings the houseboat back.** It's at the same dock as in Chapter 3, inside and out, from Chapter 4 on.
 - **Puts the furniture back in order.** You get the tidy version of the rooms, not the trashed one.
@@ -17,6 +21,16 @@ Raul's houseboat isn't there once the story is done with it. This mod restores i
 - **Lets you use your phone in bed.** Lie down and choose **Phone**.
 - **Adds the game's own wardrobe,** with the same menu and clothes as at a safehouse.
 - **Adds a map icon** with the game's safehouse symbol, named Raul's Houseboat.
+
+<!-- photos -->
+| Living room | Bedroom |
+| --- | --- |
+| ![The living room of Raul's houseboat](images/living-room.jpg) | ![The main bedroom of Raul's houseboat](images/bedroom.jpg) |
+
+| Gun closet | Upper deck |
+| --- | --- |
+| ![The open gun closet](images/gun-closet.jpg) | ![The bar on the upper deck](images/bar.jpg) |
+<!-- /photos -->
 
 ## What you need
 
